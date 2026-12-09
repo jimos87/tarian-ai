@@ -36,6 +36,22 @@ Build an outpost into a working colony. Run shipyards and station factories, fly
 | **Research** | Queue skill ranks and earn production and ship upgrades. The first three ranks use base times of 10, 20, and 40 minutes. |
 | **Mining and station displays** | Toggle drill coverage with **Numpad 8**. Set up dedicated inventory, treasury, factory, and berth LCDs. |
 
+## In-game screenshots
+
+Captured during development. The interface may look different in the latest build.
+
+### Colony overview
+
+![Colony overview showing treasury, services, development, and the market counter](./tarian-colony-screen.jpg)
+
+### Cockpit LCDs
+
+![Mining cockpit with TCAS and GPWS, mining telemetry, and the squawk display](./tarian-cockpit-lcds.jpg)
+
+### Shipyard
+
+![Shipyard controls for scanning, quotes, materials, and financing](./tarian-shipyard-screen.jpg)
+
 ## Downloads and verification
 
 The **Source ZIP** contains the complete 0.1.143 source and build instructions. Both archives include the detailed user guide and tag examples. [SHA-256 checksums](https://github.com/jimos87/tarian-ai/releases/download/v0.1.143/SHA256SUMS.txt) are available for both downloads.
