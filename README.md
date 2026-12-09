@@ -6,13 +6,16 @@
 
 <img src="./FarmTerminal.png" alt="Illustrated Halwyn colony with greenhouses, solar arrays, and a landing pad" width="540">
 
-**v0.1.143** · **Windows / Steam** · **Local single-player**
+**Early Access** · **v0.1.143** · **Windows / Steam** · **Local single-player**
 
 [**Download Plugin Loader ZIP**](https://github.com/jimos87/tarian-ai/releases/download/v0.1.143/Tarian-0.1.143-PluginLoader.zip) · [Source ZIP](https://github.com/jimos87/tarian-ai/releases/download/v0.1.143/Tarian-0.1.143-Source.zip) · [Release notes](https://github.com/jimos87/tarian-ai/releases/tag/v0.1.143)
 
 </div>
 
 Build an outpost into a working colony. Run shipyards and station factories, fly with live cockpit instruments, and take engineering commissions as your settlement grows.
+
+> [!NOTE]
+> **Early Access.** Tarian is still in active development. Features and balance may change between releases.
 
 > [!WARNING]
 > **Coded with OpenAI Codex. Use at your own risk.** Tarian is an unofficial, experimental, unsigned plugin. Back up your world and Tarian data before installing. This release was built against Steam game build **4.1.1.90**.
