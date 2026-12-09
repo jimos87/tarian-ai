@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../IffModel.cs" />
+    <Compile Include="../../DefconStatus.cs" />
+    <Compile Include="../../IffLookup.cs" />
+    <Compile Include="../../OperationsMath.cs" />
+    <Compile Include="../../ColonyEconomy.cs" />
+    <Compile Include="../../LivingColonyBusiness.cs" />
+    <Compile Include="../../LivingColonyContracts.cs" />
+    <Compile Include="../../ColonyTrade.cs" />
+    <Compile Include="../../CommodityPricing.cs" />
+    <Compile Include="../../LivingColonyEconomy.cs" />
+    <Compile Include="../../OperationalIncidents.cs" />
+    <Compile Include="../../SkillTree.cs" />
+    <Compile Include="../../TurnaroundProfile.cs" />
+    <Compile Include="../../EngineeringAssessment.cs" />
+    <Compile Include="../../FlightReadiness.cs" />
+    <Compile Include="../../QraAudioSequence.cs" />
+    <Compile Include="../../TrafficPrediction.cs" />
+    <Compile Include="../../FlightSpeedSettings.cs" />
+    <Compile Include="../../IndustryState.cs" />
+    <Compile Include="../../ShipyardPricing.cs" />
+    <Compile Include="../../Game/ShipCargoPlanning.cs" />
+  </ItemGroup>
+</Project>

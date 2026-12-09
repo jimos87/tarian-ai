@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Tarian Companion</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../Assets/Workspace/FarmTerminal.png" LogicalName="Tarian.FarmTerminal.png" />
+    <EmbeddedResource Include="Branding/TarianEmblem.png" LogicalName="Tarian.Branding.TarianEmblem.png" />
+    <Compile Include="../Game/ShipCargoPlanning.cs" Link="ShipCargoPlanning.cs" />
+    <Compile Include="../TurnaroundProfile.cs" Link="TurnaroundProfile.cs" />
+    <Compile Include="../TagReference.cs" Link="TagReference.cs" />
+    <Compile Include="../TurnaroundBoard.cs" Link="TurnaroundBoard.cs" />
+    <Compile Include="../IffModel.cs" Link="IffModel.cs" />
+    <Compile Include="../ColonyEconomy.cs" Link="ColonyEconomy.cs" />
+    <Compile Include="../LivingColonyBusiness.cs" />
+    <Compile Include="../LivingColonyContracts.cs" />
+    <Compile Include="../ColonyTrade.cs" />
+    <Compile Include="../LivingColonyEconomy.cs" Link="LivingColonyEconomy.cs" />
+    <Compile Include="../OperationalIncidents.cs" Link="OperationalIncidents.cs" />
+    <Compile Include="../DefconStatus.cs" Link="DefconStatus.cs" />
+    <Compile Include="../IffLookup.cs" Link="IffLookup.cs" />
+  </ItemGroup>
+</Project>
